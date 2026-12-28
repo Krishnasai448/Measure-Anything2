@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#FF0B0E12</color>
+    <color name="signal_amber">#FFFFB300</color>
+    <color name="precision_cyan">#FF00D1B2</color>
+    <color name="launcher_bg">#FF11182A</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

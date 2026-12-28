@@ -1,0 +1,59 @@
+<resources>
+    <string name="app_name">MeasureAnything</string>
+    <string name="tagline">Precision AR Measurement</string>
+    <string name="estimate_disclaimer">Camera-based measurements are estimates for everyday reference, not certified surveying measurements.</string>
+    <string name="offline_privacy_badge">100% On-Device • Works Offline • No Account Required</string>
+
+    <!-- Navigation & Common -->
+    <string name="nav_back">Navigate back</string>
+    <string name="action_continue">Continue</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_get_started">Get Started</string>
+    <string name="action_done">Done</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_share">Share</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_capture">Capture</string>
+    <string name="action_help">Help</string>
+    <string name="action_settings">Settings</string>
+    <string name="action_retry">Check Again</string>
+    <string name="action_install_arcore">Install / Update ARCore</string>
+    <string name="action_grant_camera">Grant Camera Permission</string>
+    <string name="action_open_settings">Open App Settings</string>
+    <string name="action_close_polygon">Close Loop</string>
+    <string name="action_add_point">Place Point</string>
+
+    <!-- Features -->
+    <string name="feature_quick_title">Quick Measure</string>
+    <string name="feature_quick_desc">Point-to-point distance</string>
+    <string name="feature_object_title">Object Dimensions</string>
+    <string name="feature_object_desc">Length, width &amp; height</string>
+    <string name="feature_height_title">Measure Height</string>
+    <string name="feature_height_desc">Vertical elevation</string>
+    <string name="feature_room_title">Room Measurement</string>
+    <string name="feature_room_desc">Walls, perimeter &amp; floor</string>
+    <string name="feature_area_title">Area Calculator</string>
+    <string name="feature_area_desc">Polygon surface area</string>
+    <string name="feature_converter_title">Unit Converter</string>
+    <string name="feature_converter_desc">Instant length &amp; area</string>
+    <string name="feature_history_title">Measurement History</string>
+    <string name="feature_history_desc">Saved offline records</string>
+    <string name="feature_compatibility">Device Compatibility</string>
+
+    <!-- Tracking status -->
+    <string name="status_initializing">Tracking initializing…</string>
+    <string name="status_move_slowly">Move phone slowly to scan surfaces</string>
+    <string name="status_surface_detected">Surface detected — tap to place point</string>
+    <string name="status_tracking_lost">Tracking lost — point at textured area</string>
+    <string name="status_insufficient_light">Low light — brighten the area</string>
+    <string name="status_excessive_motion">Slow down — moving too quickly</string>
+    <string name="status_insufficient_features">Surface too plain — aim at edges or texture</string>
+    <string name="status_point_placed">Measurement point placed</string>
+    <string name="status_measurement_complete">Measurement complete</string>
+    <string name="status_no_surface_lock">Move closer or pan slowly until a surface locks</string>
+</resources>

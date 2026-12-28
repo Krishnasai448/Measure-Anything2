@@ -1,0 +1,6 @@
+{
+  "name": "MeasureAnything",
+  "description": "Real-world AR measuring app powered by ARCore for distances, heights, objects, rooms, polygon areas, unit conversion, and offline measurement history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
